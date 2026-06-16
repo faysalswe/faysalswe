@@ -2,7 +2,7 @@
 
 ## 👨‍💻 About Me
 
-7 years building **scalable microservices architectures** with .NET and modern frontend stacks (React, Next.js, Angular). I architect systems that handle growth, find bottlenecks under pressure, and automate deployment pipelines.
+Building **scalable microservices architectures** with .NET and modern frontend stacks (React, Next.js, Angular). I architect systems that handle growth, find bottlenecks under pressure, and automate deployment pipelines.
 
 **Solving complex system problems. Building for scale.**
 
